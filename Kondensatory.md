@@ -8,8 +8,7 @@ często bez spuchniętego denka.
 
 > **Stan wiedzy.** Ta strona zbiera to, co piszą źródła wymienione niżej, a przy
 > każdej pozycji podaje, skąd ona pochodzi. Własnej naprawy opisanej tu jeszcze nie
-> ma. Pozycji, których nie znaleźliśmy w żadnym źródle, nie wpisujemy do tabeli
-> jako pewnych (patrz [Niepotwierdzone](#niepotwierdzone)).
+> ma.
 
 ## Który to model
 
@@ -25,7 +24,9 @@ Model sprawdzisz poleceniem `cat /proc/boxtype` albo po otwarciu obudowy.
 ## Co wymienić
 
 Oznaczenia: **[J]**: [jacektorun.pl, Nbox Enigma2 info](http://www.jacektorun.pl/Nbox_Enigma2_info.html);
-**[G]**: [forum Graterlii, „Kondensatory nBox”](https://forum.graterlia.tv/topic/38-kondensatory-nbox/).
+**[G]**: [forum Graterlii, „Kondensatory nBox”](https://forum.graterlia.tv/topic/38-kondensatory-nbox/);
+**[Z]**: [zanotowane.pl, „Wymiana kondensatorów BSKA, Nbox”](https://zanotowane.pl/52/421/wymiana,kondensatorow,bska,nbox.php) (lista od użytkownika yoshi82);
+**[E]**: [elektroda.pl, wątek ze zdjęciem płyty BSKA](https://www.elektroda.pl/rtvforum/topic2529786.html).
 
 ### Płyta główna (wszystkie modele)
 
@@ -40,12 +41,28 @@ Oznaczenia: **[J]**: [jacektorun.pl, Nbox Enigma2 info](http://www.jacektorun.pl
 
 [J] zaleca najlepiej wszystkie cztery C270–C273 na 680 µF.
 
+#### Gdzie są na płycie
+
+**[Zdjęcie płyty ADB 5800S BSKA z zaznaczonymi C270, C271, C272, C273, C541, C518
+i C122](https://obrazki.elektroda.pl/9969179100_1364019591.jpg)** [E]. Wszystkie
+siedzą w bloku przetwornic pod płytką głowicy, między kośćmi RAM (Hynix) a układem
+STV6412 (przełącznik audio/wideo):
+
+- **C270, C273, C271** jeden pod drugim w pionie, po lewej stronie przetwornic (dławiki
+  z nadrukiem 220/820);
+- **C272** osobno po prawej, obok C539;
+- **C541** i **C518** obok siebie niżej, przy pustym polu C449;
+- **C122** na samym dole, pod C518, obok pamięci RAM.
+
+Oznaczenia są też w sitodruku na płycie, więc po zdjęciu głowicy można się nimi
+kierować.
+
 ### Głowica i okolice
 
 | Model | Pozycje | Uwagi | Źródło |
 |---|---|---|---|
-| BSKA | C95, C96, C97, C113 | **C96: 680 µF zamiast 470 µF**; wartości pozostałych strona nie podaje | [J] |
-| BSLA | C95, C96, C97, C113, C153, C154, często C137, C152 | C96 jak w BSKA | [J] |
+| BSKA | C95, C97 (1000 µF/16 V); C96, C112, C113 (470 µF/16 V) | **C96: 680 µF zamiast 470 µF** | [J] (pozycje, C96), [Z] (wartości, C112) |
+| BSLA | jak BSKA oraz C153, C154 (470 µF/16 V), często C137, C152 (100 µF/25 V) | C96 jak w BSKA | [J], [Z] (wartości) |
 | BZZB | C293 (1000 µF, warto większy), często C5, C294 | autor testował 1000 µF w większej obudowie albo 1500 µF | [J] |
 | BXZB | CA97 obok głowicy na płycie | zalecany większy | [J] |
 | BZZB | C70, C71 (100 µF) przy pamięciach RAM | — | [J] |
@@ -56,6 +73,9 @@ Oznaczenia: **[J]**: [jacektorun.pl, Nbox Enigma2 info](http://www.jacektorun.pl
   (10 000 h) [G]; równie dobre są Panasonic FR/FM, Nichicon HE/HW, Rubycon ZLH.
 - [J]: 680 µF/16 V 10×16 mm, 470 µF/25 V 10×16 mm albo 680 µF/16 V 8×20 mm. Na głowicę
   mogą być niższe, np. 470 µF/16 V 10×13 mm.
+  [Zdjęcie porównawcze rozmiarów od Jacka](https://www.jacektorun.pl/1_Kondensatory_2_opis_2.jpg):
+  10×16 mm polecane, 10×13 mm „może być”, Jamicon WL 680 µF 8×20 mm na 2–3 lata,
+  **680 µF 8×16 i 470 µF 8×13 odradzane** (wytrzymują ok. roku).
 - **W BXZB tylko średnica 8 mm** (680 µF 8×20), bo 10 mm się nie mieści [J].
 - Wyższe napięcie (25 V zamiast 16 V) daje zapas; pojemność zostaw jak w oryginale,
   chyba że źródło każe dać większą (C272, C96) [G].
@@ -86,20 +106,6 @@ Oznaczenia: **[J]**: [jacektorun.pl, Nbox Enigma2 info](http://www.jacektorun.pl
 na zdrowym torze przy SNR 99% widzieliśmy wartości 5–10. Porównuj BER w chwili
 przycięcia z BER na tym samym transponderze w spokojnym okresie albo na innym boxie.
 
-## Niepotwierdzone
-
-Te pozycje podał inny asystent AI, ale nie znaleźliśmy ich w żadnym z wymienionych
-źródeł. Zanim cokolwiek z tej listy wylutujesz, sprawdź na płycie i na forum:
-
-- **C100, C382** (100 µF) jako kondensatory przy RAM w białym nBoxie. [J] podaje
-  kondensatory przy RAM tylko dla BZZB (C70, C71).
-- **C112** na głowicy BSKA.
-- Wartości **C95, C97 = 1000 µF** i **C113 = 470 µF** na głowicy BSKA. [G] mówi tylko
-  ogólnie o dwóch 1000 µF „pod głowicą”.
-- Twierdzenie, że C270–C273 zasilają przetwornicę 13/18 V konwertera.
-- Rozdzielenie objawów, że głowica daje kwadraty, a RAM zatrzymanie obrazu bez
-  kwadratów. Brzmi rozsądnie, ale źródło tego nie mówi.
-
 ## Przy lutowaniu
 
 - Odłącz zasilacz od boxa i od gniazdka.
@@ -117,8 +123,11 @@ Te pozycje podał inny asystent AI, ale nie znaleźliśmy ich w żadnym z wymien
   zalecane typy i rozmiary kondensatorów.
 - [Forum Graterlii: Kondensatory nBox](https://forum.graterlia.tv/topic/38-kondensatory-nbox/):
   lista C270–C273, C541, C122, C518 (post mickey, 25.10.2015), typy, zasilacz.
+- [zanotowane.pl: Wymiana kondensatorów BSKA, Nbox](https://zanotowane.pl/52/421/wymiana,kondensatorow,bska,nbox.php):
+  wartości kondensatorów na głowicach BSKA/BSLA.
+- [elektroda.pl: wątek ze zdjęciem płyty BSKA](https://www.elektroda.pl/rtvforum/topic2529786.html)
+  ([zdjęcie](https://obrazki.elektroda.pl/9969179100_1364019591.jpg)): rozmieszczenie C270–C273,
+  C541, C518, C122.
 - [elektroda.pl: Nbox 5800 BXZB zacina obraz](https://www.elektroda.pl/rtvforum/topic3662024.html).
 - [elektroda.pl: nbox piszczenie i restartowanie](https://www.elektroda.pl/rtvforum/topic3412548.html):
   najpierw napięcia i kondensatory w torze zasilania.
-- Analiza Gemini (2026-11): zgodna ze źródłami w pozycjach płyty głównej i głowic.
-  Pozycje bez potwierdzenia trafiły do sekcji wyżej.
