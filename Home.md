@@ -17,6 +17,8 @@ Polish; tables should be readable with a translator.*
 - [[GraterliaOS]] — obraz Graterlii (OpenPLi 2016, Python 2.7, feed opkg)
 - [[Jak rozpoznać obraz na boxie|Jak-rozpoznac-obraz]] — kilka komend przez
   telnet/SSH, które mówią, co siedzi w NAND
+- [[U-boot i NOR|U-boot-i-NOR]] — dwa u-booty (Freebox, B4Team), menu startowe,
+  zestawy ENV z powtarzającymi się MAC-ami, numer egzemplarza z kości NOR
 
 ## Modele
 
