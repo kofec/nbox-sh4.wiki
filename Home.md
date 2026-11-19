@@ -12,8 +12,8 @@ Polish; tables should be readable with a translator.*
 
 - [[Obrazy nBox|Obrazy-nBox]] — porównanie obrazów dostępnych w internecie:
   jądro, wersja enigmy, Python, wtyczki, softcamy, pułapki
-- [[Freebox E2 8.6|Freebox-E2-8.6]] — trzy warianty „OpenPLi 8.6”
-  (jacektorun.pl 2016, sat-mar 2017, sat-mar 2019)
+- [[Freebox E2 8.6|Freebox-E2-8.6]] — cztery warianty „OpenPLi 8.6”
+  (sat-mar 2015, jacektorun.pl 2016, sat-mar 2017, sat-mar 2019)
 - [[GraterliaOS]] — obraz Graterlii (OpenPLi 2016, Python 2.7, feed opkg)
 - [[Jak rozpoznać obraz na boxie|Jak-rozpoznac-obraz]] — kilka komend przez
   telnet/SSH, które mówią, co siedzi w NAND

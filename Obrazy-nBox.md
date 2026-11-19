@@ -21,7 +21,13 @@ Stan na listopad 2026. Każdy obraz pobrany, rozpakowany (jffs2 przez
 | softcamy w `/var/bin` | oscam 4709 / 7119 / 8648 (1.10rc), gbox 8.06, mgcamd 1.35 i 1.38, newcs 1.65, sbox | oscam 7119 / 10670 / 11281 / 11390 / 11391, `oscam_conax_pairing`, mgcamd 1.35, newcs 1.65 | oscam 11431 i 11431_FEDC, `oscam_conax_pairing` | brak (pakiet `oscam-gos` z feedu) |
 | zapis do NAND | bez sprawdzania | bez sprawdzania | **CRC32 przed i po zapisie** | — |
 
-Wniosek: trzy obrazy „OpenPLi 8.6” to **ten sam Freebox E2 z 2014 roku** —
+Czwarty, najstarszy wariant to obraz sat-mar z 23.10.2015 („pod splitery,
+nowa lista NC+, nowy oscam”), dostępny już tylko jako załącznik na elektroda.pl.
+Jest bazą paczki z jacektorun.pl: to samo jądro `0211`, ta sama enigma, ale bez
+IPTVPlayera i dodatków z 2016, za to z oscamem 10943. Opis:
+[[Freebox E2 8.6|Freebox-E2-8.6]].
+
+Wniosek: obrazy „OpenPLi 8.6” to **ten sam Freebox E2 z 2014 roku** —
 plik `enigma2` jest w nich bajt w bajt identyczny. Różnią się jądrem (2016 ma
 starsze), zestawem softcamów, wtyczek, skórek i list kanałów. Graterlia to inny
 system: nowsza enigma, Python 2.7, menedżer pakietów z działającym feedem, SSH.

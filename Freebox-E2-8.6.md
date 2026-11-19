@@ -5,13 +5,39 @@ występuje jako „OpenPLi 8.6”, „E2 8.6 Freebox”, „8,6 BXZB BZZB BSKA B
 Plik `/etc/image-version` ma `version=0860201406250000` (8.6, 2014-06-25).
 Program `enigma2` leży w `/usr/local/bin/`, nie w `/usr/bin/`.
 
-W internecie są co najmniej trzy składanki tego samego obrazu — **enigma jest
+W internecie są co najmniej cztery składanki tego samego obrazu — **enigma jest
 w nich identyczna**, różnią się dodatkami. Porównanie w tabeli:
 [[Obrazy nBox|Obrazy-nBox]].
+
+## sat-mar.com.pl, 2015-10-23
+
+- `OPENPLI 8,6 23.10.15 POD SPLITERY N.LISTA NC+P N.OSCAM .POPRAW.SZYBKIE WYSZUKIWANIE`
+  — na stronie sat-mar już go nie ma; kopia jest jako załącznik (47 MB, po
+  zalogowaniu) w [poście na elektroda.pl z 12.05.2016](https://www.elektroda.pl/rtvforum/topic3202246.html#15667491).
+  „23.10.15” to data, nie rok 2023.
+- **baza obrazu z jacektorun.pl**: 4260 plików identycznych, różnice to
+  głównie listy kanałów i dodatki dołożone w 2016
+- jądro `2.6.32.59_stm24_0211` (2014), identyczne jak w jacektorun.pl
+- „pod splitery”: oba tunery mają ustawiony DiSEqC A = Hot Bird 13°E,
+  B = Astra 19,2°E
+- „nowa lista NC+”: listy kanałów z 24.10.2015, FastSearch v1.3 z poprawką
+  dla NC+ (HB i HB-Astra)
+- „nowy oscam”: oscam 10943 (`1.20-unstable`) jako domyślny softcam, do tego
+  oscam 4709 / 7119 / 8648, mgcamd 1.35 / 1.38, newcs 1.65, gbox 8.06;
+  `oscam.server` ma tylko czytnik karty `sci0`
+- **bez IPTVPlayera**, bez ClearMem, PermanentTimeshift, AutoStandby,
+  SHOUTcast, WeatherPlugin — to wszystko dołożył dopiero obraz z 2016
+- skórki: Elgato-HD, PKT_GoldHD / RedHD / SilverHD, BigPicon, blackGlass-HD,
+  infinityHD-nbox
+- `/etc/network/interfaces` ma statyczny adres Wi-Fi `ra0` z sieci autora
+  obrazu (karta jest wyłączona w `wlan.conf`, `eth0` dostaje adres z DHCP)
+- przy rozpakowaniu `oscam8648` i `gbox806` wyszły ucięte (błąd dekompresji
+  jffs2) — jeśli mają być używane, sprawdzić je na boxie
 
 ## jacektorun.pl, 2016-09-19
 
 - [Nbox_5800_Enigma2_FB_8.6_openPLI_z_dodatkami.zip](https://www.jacektorun.pl/Nbox_5800_Enigma2_FB_8.6_openPLI_z_dodatkami.zip)
+- obraz sat-mar z 2015 z dodatkami i nowszymi listami kanałów
 - **starsze jądro** `2.6.32.59_stm24_0211` (2014), `kernel.img` 2 MB
 - najwięcej dodatków: PermanentTimeshift, AutoStandby, SHOUTcast,
   WeatherPlugin, 4tube, beeg, djcrashUpdater, ClearMem
@@ -50,7 +76,7 @@ w nich identyczna**, różnią się dodatkami. Porównanie w tabeli:
 - ⚠️ `rcS` ustawia stały MAC `00:03:91:92:93:75` i `promisc` — patrz
   [[Obrazy nBox|Obrazy-nBox#na-co-uważać]]
 
-## Wspólne dla wszystkich trzech
+## Wspólne dla wszystkich
 
 - NAND: `mtd0` `rootfs` 60 MB (jffs2), `mtd1` `kernel` 4 MB;
   `root=/dev/mtdblock0 rootfstype=jffs2 init=/bin/devinit`
