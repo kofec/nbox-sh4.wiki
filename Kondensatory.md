@@ -43,8 +43,13 @@ Oznaczenia: **[J]**: [jacektorun.pl, Nbox Enigma2 info](http://www.jacektorun.pl
 
 #### Gdzie są na płycie
 
-**[Zdjęcie płyty ADB 5800S BSKA z zaznaczonymi C270, C271, C272, C273, C541, C518
-i C122](https://obrazki.elektroda.pl/9969179100_1364019591.jpg)** [E]. Wszystkie
+[![Płyta ADB 5800S BSKA z zaznaczonymi C270–C273, C541, C518 i C122](https://obrazki.elektroda.pl/9969179100_1364019591.jpg)](https://obrazki.elektroda.pl/9969179100_1364019591.jpg)
+
+*Zdjęcie z [elektroda.pl](https://www.elektroda.pl/rtvforum/topic2529786.html) [E].
+Gdyby się nie wyświetlało:
+[bezpośredni link](https://obrazki.elektroda.pl/9969179100_1364019591.jpg).*
+
+**Płyta ADB 5800S BSKA z zaznaczonymi C270, C271, C272, C273, C541, C518 i C122.** Wszystkie
 siedzą w bloku przetwornic pod płytką głowicy, między kośćmi RAM (Hynix) a układem
 STV6412 (przełącznik audio/wideo):
 
