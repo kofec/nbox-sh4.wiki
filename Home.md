@@ -19,6 +19,8 @@ Polish; tables should be readable with a translator.*
   telnet/SSH, które mówią, co siedzi w NAND
 - [[U-boot i NOR|U-boot-i-NOR]] — dwa u-booty (Freebox, B4Team), menu startowe,
   zestawy ENV z powtarzającymi się MAC-ami, numer egzemplarza z kości NOR
+- [[Kondensatory i przycinanie obrazu|Kondensatory]] — które kondensatory wymienić
+  przy przycinaniu i kwadratach na obrazie, wg jacektorun.pl i forów, ze źródłami
 
 ## Modele
 
